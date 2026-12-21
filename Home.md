@@ -14,6 +14,17 @@ My build of [wire-pod](https://github.com/kercre123/wire-pod), the free server t
   silence (was 0.18 s and 0.23 s), so the robot's own motor and animation noise doesn't cut a command short.
 - **Ready-made downloads.** Each version (v1.0.0, v1.0.1, ...) is built for x86-64 and 64-bit ARM (e.g. Raspberry Pi 4/5
   with a 64-bit OS) and published under [Releases](https://github.com/bornaradusin/wire-pod/releases) with notes on what changed. `start.sh` runs it when `STT_SERVICE=whisper`.
+- **Set up WallyOS.** The Bot Setup page walks through connecting a robot, Wi-Fi, installing the newest
+  [WallyOS](https://github.com/bornaradusin/WallyOS) and activating it. The standard setup is still under Advanced.
+- **Two volumes.** The robot's Volume settings have **Sounds** and **Speaking** (his voice only, WallyOS 1.1.0 or later),
+  each from Mute to High.
+- **Live battery.** The robot card shows the battery level and voltage, updated every 10 seconds.
+- **Knowledge face while thinking.** Every question the AI answers shows the knowledge animation while the answer is
+  on its way, not only after "I have a question".
+- **Camera questions.** "What do you see?" and "What am I holding?" take a new photo every time and answer plainly
+  (needs an AI model that understands images).
+- **WallyOS voice commands.** It knows the phrases for WallyOS's games and tricks (sing, dice, coin, rock paper
+  scissors, high five and more).
 
 ## Install
 
