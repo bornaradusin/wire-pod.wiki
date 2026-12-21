@@ -42,6 +42,8 @@ an issue instead of changing anything.
 
 ## Credits
 
+This build (local Whisper, the self-updater, the camera fixes and the WallyOS voice commands) is made by [bornaradusin](https://github.com/bornaradusin).
+
 All the real work is [kercre123](https://github.com/kercre123)'s wire-pod and everyone credited there:
 [Digital Dream Labs](https://github.com/digital-dream-labs) for open-sourcing chipper and escape pod,
 [bliteknight](https://github.com/bliteknight), [dietb](https://github.com/dietb), [fforchino](https://github.com/fforchino),
