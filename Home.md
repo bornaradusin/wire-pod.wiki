@@ -12,8 +12,8 @@ My build of [wire-pod](https://github.com/kercre123/wire-pod), the free server t
   endpoint, for example a local faster-whisper on your own machine. Without it, OpenAI's is used as before.
 - **Listens until you've finished talking.** It needs 0.3 s of speech before it can stop, and stops after 0.6 s of
   silence (was 0.18 s and 0.23 s), so the robot's own motor and animation noise doesn't cut a command short.
-- **Ready-made downloads.** Every change is built for x86-64 and 64-bit ARM (e.g. Raspberry Pi 4/5 with a 64-bit OS)
-  and published under [Releases](https://github.com/bornaradusin/wire-pod/releases). `start.sh` runs it when `STT_SERVICE=whisper`.
+- **Ready-made downloads.** Each version (v1.0.0, v1.0.1, ...) is built for x86-64 and 64-bit ARM (e.g. Raspberry Pi 4/5
+  with a 64-bit OS) and published under [Releases](https://github.com/bornaradusin/wire-pod/releases) with notes on what changed. `start.sh` runs it when `STT_SERVICE=whisper`.
 
 ## Install
 
@@ -36,7 +36,8 @@ restarts wire-pod, and rolls back by itself if wire-pod doesn't start.
 
 ## Staying current
 
-Every Monday GitHub merges the latest official wire-pod and builds a new release. If a merge needs a hand, it opens
+Every Monday GitHub merges the latest official wire-pod and releases it as a new patch version (1.0.0 to 1.0.1), its
+notes listing what changed in wire-pod. If a merge needs a hand, it opens
 an issue instead of changing anything.
 
 ## Credits
