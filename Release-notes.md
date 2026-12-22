@@ -2,6 +2,30 @@
 
 Every release, newest first. This page updates itself when a release is published; downloads are on the [releases page](https://github.com/bornaradusin/wire-pod/releases).
 
+## [wire-pod 1.1.1](https://github.com/bornaradusin/wire-pod/releases/tag/v1.1.1)
+
+*2026-12-22*
+
+wire-pod 1.1.1 goes with WallyOS 1.3.2.
+
+##### Install
+
+- **Update**: click **Update now** on the Version page, run `./update-release.sh` in your wire-pod folder, or let the weekly timer do it.
+
+##### New
+
+- **"Come to my hand"**, **"power off"** and **"restart"** voice commands. Need WallyOS 1.3.2.
+- **WallyOS extras** on the robot page: longest question (3–15 s), end-of-question pause (0.2–1.5 s), speech glow, a second network name and the remote log. Need WallyOS 1.3.2.
+- **Set up WallyOS unlocks locked robots** with the community Unlock-Prod update from websetup.skittle.dev (by Froggitti and kercre123), with a backup copy if their server is down.
+- **WallyOS setup page** for machines without Bluetooth: https://bornaradusin.github.io/WallyOS/setup/
+- **Update now** button on the Version page.
+- **Release notes on the wiki**, updated with every release.
+- **"What am I holding?"** turns the robot to you before the photo. Needs WallyOS 1.3.2.
+
+##### Fixed
+
+- The robot IP address, PIN and Wi-Fi password boxes in Set up WallyOS didn't take typing.
+
 ## [wire-pod 1.1.0](https://github.com/bornaradusin/wire-pod/releases/tag/v1.1.0)
 
 *2026-12-22*
