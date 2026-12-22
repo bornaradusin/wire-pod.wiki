@@ -20,13 +20,22 @@ My build of [wire-pod](https://github.com/kercre123/wire-pod), the free server t
   each from Mute to High.
 - **Smoother animations switch.** The robot's **Animations** settings turn WallyOS's 60 fps mode on or off
   (WallyOS 1.2.0 or later). Off by default: it uses a little more power and runs warmer.
+- **Screen brightness.** The robot's **Screen** settings set his screen to Auto, Low, Medium or High (WallyOS 1.3.0 or
+  later). Auto dims it when the room is dark.
 - **Live battery.** The robot card shows the battery level and voltage, updated every 10 seconds.
 - **Knowledge face while thinking.** Every question the AI answers shows the knowledge animation while the answer is
   on its way, not only after "I have a question".
 - **Camera questions.** "What do you see?" and "What am I holding?" take a new photo every time and answer plainly
   (needs an AI model that understands images).
+- **The AI knows the moment.** It knows the time and day, the battery level, whether the robot is on its charger, and
+  who it is talking to when it recognises a face.
+- **The AI can act.** When you ask, it can dance, explore, come to you, go to the charger, fist bump, high five, roll a
+  die, flip a coin, play rock paper scissors, sing or play keepaway, once it has finished talking (some need WallyOS
+  1.3.0 or later). It can also use the WallyOS animations to show how it feels.
+- **Faster replies.** The robot starts talking as soon as the answer is ready.
+- **Combined questions.** "What time is it and how are you?" goes to the AI as a whole instead of matching only one part.
 - **WallyOS voice commands.** It knows the phrases for WallyOS's games and tricks (sing, dice, coin, rock paper
-  scissors, high five and more).
+  scissors, high five and more), and "come over here" works as the come-here command.
 
 ## Install
 
