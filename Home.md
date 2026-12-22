@@ -18,6 +18,8 @@ My build of [wire-pod](https://github.com/kercre123/wire-pod), the free server t
   [WallyOS](https://github.com/bornaradusin/WallyOS) and activating it. The standard setup is still under Advanced.
 - **Two volumes.** The robot's Volume settings have **Sounds** and **Speaking** (his voice only, WallyOS 1.1.0 or later),
   each from Mute to High.
+- **Smoother animations switch.** The robot's **Animations** settings turn WallyOS's 60 fps mode on or off
+  (WallyOS 1.2.0 or later). Off by default: it uses a little more power and runs warmer.
 - **Live battery.** The robot card shows the battery level and voltage, updated every 10 seconds.
 - **Knowledge face while thinking.** Every question the AI answers shows the knowledge animation while the answer is
   on its way, not only after "I have a question".
