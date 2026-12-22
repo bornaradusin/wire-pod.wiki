@@ -22,6 +22,8 @@ My build of [wire-pod](https://github.com/kercre123/wire-pod), the free server t
   (WallyOS 1.2.0 or later). Off by default: it uses a little more power and runs warmer.
 - **Screen brightness.** The robot's **Screen** settings set his screen to Auto, Low, Medium or High (WallyOS 1.3.0 or
   later). Auto dims it when the room is dark.
+- **Eye size.** The same **Screen** settings set his eye size to Small, Medium, Normal or Large in every animation
+  (WallyOS 1.3.1 or later).
 - **Live battery.** The robot card shows the battery level and voltage, updated every 10 seconds.
 - **Knowledge face while thinking.** Every question the AI answers shows the knowledge animation while the answer is
   on its way, not only after "I have a question".
@@ -34,8 +36,16 @@ My build of [wire-pod](https://github.com/kercre123/wire-pod), the free server t
   1.3.0 or later). It can also use the WallyOS animations to show how it feels.
 - **Faster replies.** The robot starts talking as soon as the answer is ready.
 - **Combined questions.** "What time is it and how are you?" goes to the AI as a whole instead of matching only one part.
+- **Spoken reminders.** "Remind me to take the washing out in 20 minutes" (or "at 5 pm", "tomorrow at 9", "in half an
+  hour") and at that time the robot wakes up, says hello and tells you, by name if he has just seen you. "What are my
+  reminders?" and "cancel my reminders" work too. They are kept in `chipper/jdocs/reminders.json`, so a restart
+  doesn't lose them (English only).
 - **WallyOS voice commands.** It knows the phrases for WallyOS's games and tricks (sing, dice, coin, rock paper
   scissors, high five and more), and "come over here" works as the come-here command.
+- **WallyOS 1.3.1 commands.** "Initiate self-destruct" and "play with the laser". With 1.3.1 reminders also show a ringing
+  bell on his screen.
+- **The AI never drives him.** Animations the AI picks during a conversation leave his wheels alone, so he stays on his
+  charger.
 
 ## Install
 
