@@ -2,6 +2,20 @@
 
 Every release, newest first. This page updates itself when a release is published; downloads are on the [releases page](https://github.com/bornaradusin/wire-pod/releases).
 
+## [wire-pod 1.2.4](https://github.com/bornaradusin/wire-pod/releases/tag/v1.2.4)
+
+*2026-12-26*
+
+wire-pod 1.2.4 goes with WallyOS 1.3.5.
+
+##### Install
+
+- **Update**: click **Update now** under **Updates & look**, run `./update-release.sh` in your wire-pod folder, or let the weekly timer do it.
+
+##### Fixed
+
+- **Hey Wally button**: the button on the robot page always makes him listen, also when his back button is set to Home Assistant, mute or time and weather.
+
 ## [wire-pod 1.2.3](https://github.com/bornaradusin/wire-pod/releases/tag/v1.2.3)
 
 *2026-12-26*
