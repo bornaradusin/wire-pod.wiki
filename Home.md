@@ -54,7 +54,8 @@ My build of [wire-pod](https://github.com/kercre123/wire-pod), the free server t
 - **Set up a new robot over Bluetooth** from wire-pod's own page.
 - **Home Assistant.** Messages, announcements, battery and sensors for each robot through the
   [WallyOS integration](https://github.com/bornaradusin/wire-pod-homeassistant). With WallyOS 1.3.5 the robot sends
-  its state only when it changes, so it uses less CPU.
+  its state only when it changes, so it uses less CPU. Integration 1.2.0 with wire-pod 1.2.6 adds the robot's
+  settings, Restart and Power off buttons and the WallyOS update.
 - **WallyOS 1.3.5 commands.** Hide and seek, cheer for me, it's my birthday, freeze, give me a kiss, fire truck, be a
   dog, be a cat, do an animal, let's work out, are you hungry, how does the wild west sound, how does formula one
   sound and how bad are you. "Bless you" after he sneezes and "boo!" while he has hiccups work without the wake word.
@@ -65,6 +66,30 @@ My build of [wire-pod](https://github.com/kercre123/wire-pod), the free server t
 - **Restart and Power off.** Buttons on the robot page's **Robot & network** tab, each asks first (WallyOS 1.3.6 or later).
 - **Test features.** A switch on the **Robot & network** tab shows a **Test features** tab with the style switches
   (WallyOS 1.3.6 or later): turn the Viccyware or WallyOS animations and sounds on or off. Vector's own are always on.
+- **Scan lines.** On the robot page's **Screen & eyes** tab: off, faint, light or normal (WallyOS 1.3.7 or later).
+- **Face overlay.** On the same tab: a picture inside his eyes (pride flags, frog, rainbow, galaxy, or your own 184 x 96
+  JPEG uploaded there), with an opacity slider (WallyOS 1.3.7 or later). No restart needed.
+- **WallyOS update.** On the **Robot & network** tab: his WallyOS version and the newest release, and one **Update**
+  button. It's greyed out while he runs the newest; when a newer one is out, one click and he downloads and installs it,
+  then restarts by himself, with the progress on the button. **Check now** looks on GitHub again (WallyOS 1.3.7 or later,
+  wire-pod 1.2.7 or later).
+- **Ask about what he sees from Lua.** `describeCamera("question")` takes one photo (no movement) and returns the AI's
+  answer and an error message, using the same AI and model as "what do you see?" (the model must accept images). Use
+  the answer however you like:
+
+  ```lua
+  assumeBehaviorControl(20)
+  local answer, err = describeCamera("What colour is the thing in front of you?")
+  if answer ~= "" then
+    sayText(answer)
+    if string.find(string.lower(answer), "red") then playAnimation("anim_pounce_success_01") end
+  else
+    sayText("Sorry, I couldn't make that out.")
+  end
+  releaseBehaviorControl()
+  ```
+- **Settings sent together arrive.** Several settings changed at once (from Home Assistant, or custom back-light colours)
+  are sent to the robot one after another, so none is lost.
 - **The AI never drives him.** Animations the AI picks during a conversation leave his wheels alone, so he stays on his
   charger.
 
