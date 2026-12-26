@@ -44,6 +44,21 @@ My build of [wire-pod](https://github.com/kercre123/wire-pod), the free server t
   scissors, high five and more), and "come over here" works as the come-here command.
 - **WallyOS 1.3.1 commands.** "Initiate self-destruct" and "play with the laser". With 1.3.1 reminders also show a ringing
   bell on his screen.
+- **A page per robot.** Tabs, one-tap buttons for every setting and a layout that works on phones. The settings show
+  what is saved on the robot (WallyOS 1.3.3 or later).
+- **Eye colour.** Presets, or red, green and blue sliders.
+- **Drive & camera.** Take control, drive, move his head and lift, say text, play a sound and take a photo.
+- **Robot logs.** The last 7 days are kept and shown on the Log page (WallyOS 1.3.3 or later).
+- **Button & lights.** Choose what a single press on his back does, pick back-light packs from other Vector projects,
+  or set your own colour and pattern for each state.
+- **Set up a new robot over Bluetooth** from wire-pod's own page.
+- **Home Assistant.** Messages, announcements, battery and sensors for each robot through the
+  [WallyOS integration](https://github.com/bornaradusin/wire-pod-homeassistant). With WallyOS 1.3.5 the robot sends
+  its state only when it changes, so it uses less CPU.
+- **WallyOS 1.3.5 commands.** Hide and seek, cheer for me, it's my birthday, freeze, give me a kiss, fire truck, be a
+  dog, be a cat, do an animal, let's work out, are you hungry, how does the wild west sound, how does formula one
+  sound and how bad are you. "Bless you" after he sneezes and "boo!" while he has hiccups work without the wake word.
+- **Habitat mode switch.** On the robot page: he stays playful and treats white lines as the edge.
 - **The AI never drives him.** Animations the AI picks during a conversation leave his wheels alone, so he stays on his
   charger.
 
