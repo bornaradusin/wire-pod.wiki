@@ -2,6 +2,100 @@
 
 Every release, newest first. This page updates itself when a release is published; downloads are on the [releases page](https://github.com/bornaradusin/wire-pod/releases).
 
+## [wire-pod 1.2.3](https://github.com/bornaradusin/wire-pod/releases/tag/v1.2.3)
+
+*2026-12-26*
+
+wire-pod 1.2.3 goes with WallyOS 1.3.5.
+
+##### Install
+
+- **Update**: click **Update now** under **Updates & look**, run `./update-release.sh` in your wire-pod folder, or let the weekly timer do it.
+
+##### Improved
+
+- **Home Assistant**: robots on WallyOS 1.3.5 send their state when it changes, instead of wire-pod keeping a status stream open to them all the time. The robot uses less CPU, awake and asleep. Home Assistant shows the same entities and values. Older robots work as before.
+
+## [wire-pod 1.2.2](https://github.com/bornaradusin/wire-pod/releases/tag/v1.2.2)
+
+*2026-12-25*
+
+wire-pod 1.2.2 goes with WallyOS 1.3.5.
+
+##### Install
+
+- **Update**: click **Update now** under **Updates & look**, run `./update-release.sh` in your wire-pod folder, or let the weekly timer do it.
+
+##### New
+
+- **More voice commands for WallyOS 1.3.5**: "how does the wild west sound", "how does formula one sound" and "how bad are you".
+
+## [wire-pod 1.2.1](https://github.com/bornaradusin/wire-pod/releases/tag/v1.2.1)
+
+*2026-12-25*
+
+wire-pod 1.2.1 goes with WallyOS 1.3.5.
+
+##### Install
+
+- **Update**: click **Update now** under **Updates & look**, run `./update-release.sh` in your wire-pod folder, or let the weekly timer do it.
+
+##### New
+
+- **Voice commands for WallyOS 1.3.5**: hide and seek, cheer for me, it's my birthday, freeze, give me a kiss, fire truck, be a dog, be a cat, do an animal, let's work out and are you hungry.
+- **Quick answers without the wake word**: "bless you" right after he sneezes, and "boo!" while he has hiccups.
+- **Habitat mode switch** on the robot page for WallyOS robots: he treats white lines as the edge.
+- Messages and announcements from Home Assistant are said right away, at any hour.
+
+##### Fixed
+
+- A phrase with "and" in it, like "hide and seek", is no longer split into two requests.
+
+## [wire-pod 1.2.0](https://github.com/bornaradusin/wire-pod/releases/tag/v1.2.0)
+
+*2026-12-23*
+
+wire-pod 1.2.0 goes with WallyOS 1.3.4 and the WallyOS integration for Home Assistant.
+
+##### Install
+
+- **Update**: click **Update now** under **Updates & look**, run `./update-release.sh` in your wire-pod folder, or let the weekly timer do it.
+
+##### New
+
+- **Home Assistant support**: messages, announcements, battery and sensors for each robot, through the [WallyOS integration](https://github.com/bornaradusin/wire-pod-homeassistant).
+- **Home Assistant page**: make an access key, with an option to lock the whole page behind it.
+- wire-pod is found automatically on the network.
+- **Button & lights tab**: choose what a single press on the back does, and pick back-light packs from other Vector projects.
+- **Custom back lights**: a colour and a pattern for each state.
+- The robot page shows each robot's software version and its battery, CPU and head temperatures.
+- **Set up a new robot over Bluetooth** from wire-pod's own page.
+- More natural yes and no answers in every language, such as "yeah", "nope" and "no thank you".
+- When the robot asks a question, an answer that matches nothing no longer goes to the AI.
+
+##### Removed
+
+- Alexa leftovers: the back-button Alexa option, the Alexa settings and endpoints, and the Alexa sign-in voice commands.
+
+## [wire-pod 1.1.2](https://github.com/bornaradusin/wire-pod/releases/tag/v1.1.2)
+
+*2026-12-23*
+
+wire-pod 1.1.2 goes with WallyOS 1.3.3.
+
+##### Install
+
+- **Update**: click **Update now** (under **Updates & look**; on 1.1.1 it is on the Version page), run `./update-release.sh` in your wire-pod folder, or let the weekly timer do it.
+
+##### New
+
+- **New web interface**: a page per robot with tabs, one-tap buttons for every setting, and a layout that works on phones.
+- **Robot settings show what is saved on the robot.** Needs WallyOS 1.3.3.
+- **Eye colour** presets and red, green and blue sliders.
+- **Drive & camera** tab: take control, drive, head, lift, mirror mode, say text and play a sound.
+- **Take a photo** from the robot page.
+- **Robot logs**: the last 7 days are kept and shown on the Log page. Needs WallyOS 1.3.3.
+
 ## [wire-pod 1.1.1](https://github.com/bornaradusin/wire-pod/releases/tag/v1.1.1)
 
 *2026-12-22*
