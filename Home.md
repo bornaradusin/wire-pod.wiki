@@ -118,6 +118,19 @@ Every Monday GitHub merges the latest official wire-pod and releases it as a new
 notes listing what changed in wire-pod. If a merge needs a hand, it opens
 an issue instead of changing anything.
 
+## Community
+
+Join the [Discussions](https://github.com/bornaradusin/wire-pod/discussions):
+- **[Ideas](https://github.com/bornaradusin/wire-pod/discussions/categories/ideas):** suggest something new for wire-pod, and give a thumbs up to the
+  ideas you'd like most.
+- **[Q&A](https://github.com/bornaradusin/wire-pod/discussions/categories/q-a):** help with installing wire-pod, connecting a robot, or anything that
+  isn't a bug.
+- **[Show and tell](https://github.com/bornaradusin/wire-pod/discussions/categories/show-and-tell):** Lua scripts, Home Assistant automations, photos and
+  videos.
+- **[Announcements](https://github.com/bornaradusin/wire-pod/discussions/categories/announcements):** every new release.
+
+Something broken? [Report a bug](https://github.com/bornaradusin/wire-pod/issues/new/choose).
+
 ## Credits
 
 This build (local Whisper, the self-updater, the camera fixes and the WallyOS voice commands) is made by [bornaradusin](https://github.com/bornaradusin).
