@@ -16,13 +16,13 @@ My build of [wire-pod](https://github.com/kercre123/wire-pod), the free server t
   with a 64-bit OS) and published under [Releases](https://github.com/bornaradusin/wire-pod/releases) with notes on what changed. `start.sh` runs it when `STT_SERVICE=whisper`.
 - **Set up WallyOS.** The Bot Setup page walks through connecting a robot, Wi-Fi, installing the newest
   [WallyOS](https://github.com/bornaradusin/WallyOS) and activating it. The standard setup is still under Advanced.
-- **Two volumes.** The robot's Volume settings have **Sounds** and **Speaking** (his voice only, WallyOS 1.1.0 or later),
+- **Two volumes.** The robot page's **Sound & voice** tab has **Sounds volume** and **Speaking volume** (his voice only, WallyOS 1.1.0 or later),
   each from Mute to High.
-- **Smoother animations switch.** The robot's **Animations** settings turn WallyOS's 60 fps mode on or off
+- **Smoother animations switch.** The robot page's **Screen & eyes** tab turns WallyOS's 60 fps mode on or off
   (WallyOS 1.2.0 or later). Off by default: it uses a little more power and runs warmer.
-- **Screen brightness.** The robot's **Screen** settings set his screen to Auto, Low, Medium or High (WallyOS 1.3.0 or
+- **Screen brightness.** The robot page's **Screen & eyes** tab sets his screen to Auto, Low, Medium or High (WallyOS 1.3.0 or
   later). Auto dims it when the room is dark.
-- **Eye size.** The same **Screen** settings set his eye size to Small, Medium, Normal or Large in every animation
+- **Eye size.** The same **Screen & eyes** tab sets his eye size to Small, Medium, Normal or Large in every animation
   (WallyOS 1.3.1 or later).
 - **Live battery.** The robot card shows the battery level and voltage, updated every 10 seconds.
 - **Knowledge face while thinking.** Every question the AI answers shows the knowledge animation while the answer is
@@ -58,7 +58,13 @@ My build of [wire-pod](https://github.com/kercre123/wire-pod), the free server t
 - **WallyOS 1.3.5 commands.** Hide and seek, cheer for me, it's my birthday, freeze, give me a kiss, fire truck, be a
   dog, be a cat, do an animal, let's work out, are you hungry, how does the wild west sound, how does formula one
   sound and how bad are you. "Bless you" after he sneezes and "boo!" while he has hiccups work without the wake word.
-- **Habitat mode switch.** On the robot page: he stays playful and treats white lines as the edge.
+- **Habitat mode switch.** On the robot page's **Sleep & behaviour** tab: he stays playful and treats white lines as the edge.
+- **Bedtime and wake-up time.** On the robot page's **Sleep & behaviour** tab (WallyOS 1.3.6 or later): at bedtime he goes
+  to his charger and sleeps, and noises, pokes or the lights don't wake him before the wake-up time. "Hey Wally" and
+  touching him still do.
+- **Restart and Power off.** Buttons on the robot page's **Robot & network** tab, each asks first (WallyOS 1.3.6 or later).
+- **Test features.** A switch on the **Robot & network** tab shows a **Test features** tab with the style switches
+  (WallyOS 1.3.6 or later): turn the Viccyware or WallyOS animations and sounds on or off. Vector's own are always on.
 - **The AI never drives him.** Animations the AI picks during a conversation leave his wheels alone, so he stays on his
   charger.
 
